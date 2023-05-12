@@ -57,16 +57,15 @@ sudo chmod -r 777 PDF
 
 ### Configure / Configuration
 
-Edit the file config.php and by adding your own personal parameters :
-Editez le fichier config.php en ajoutant vos propres informations personnelles :  
+Edit the file config.php and by adding your own personal parameters. Editez le fichier config.php en ajoutant vos propres informations personnelles.  
 
 ````powershell
 gedit config.php
 ````
 ### Hello World / Premier test
 
-Create a first pay example. For that, edit the file salaire.php. 
-Créez une premier salaire. Pour cela éditez le fichier salaire.php. 
+Create a first pay example. Edit the file salaire.php. 
+Créez une premier salaire. Editez le fichier salaire.php. 
 
 ````powershell
 gedit config.php
