@@ -74,11 +74,15 @@ Complete it with the following data. Entrez les informations suivantes.
 
 ````php
 $salaire->store(
-'2023', // Premier jour du mois : yyyy-mm-dd 
+'2023-04-01', // Premier jour du mois : yyyy-mm-dd 
 '2500', // Montant du salaire brut : float
 'VIR 56789' // Référence du réglement : text
 );
 ````
+
+Open web browser and go to the following location. Ouvrez un navigateur web et entrez l'adresse suivant. 
+
+> localhost/xopendsn.php
 
 
 
